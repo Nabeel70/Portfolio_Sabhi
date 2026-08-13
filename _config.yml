@@ -13,10 +13,10 @@ title                    : "Sabih Ahmad Khan — CV" # Site title
 title_separator          : "-"
 name                     : &name "Sabih Ahmad Khan" # Your name, used in the author profile and the site footer
 description              : &description "Academic portfolio and CV of Sabih Ahmad Khan, Mechanical Engineering researcher"
-url                      : ""
+url                      : "https://nabeel70.github.io"
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
-baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "academicpages/academicpages.github.io"
+baseurl                  : "/Portfolio_Sabhi" # the subpath of your site, e.g. "/blog"
+repository               : "Nabeel70/Portfolio_Sabhi"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
