@@ -1,0 +1,55 @@
+---
+layout: archive
+title: "Publications"
+permalink: /publications/
+author_profile: true
+---
+
+{% if site.author.googlescholar %}
+  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
+{% endif %}
+
+{% include base_path %}
+
+{% assign publications_sorted = site.publications | sort: 'date' | reverse %}
+
+<div class="publications">
+  {% for post in publications_sorted %}
+    {% if post.published == false %}
+      {% continue %}
+    {% endif %}
+    <article class="publication-entry">
+      <h2 class="publication-title">
+        {% if post.link %}
+          <a href="{{ post.link }}">{{ post.title }}</a>
+        {% else %}
+          <a href="{{ base_path }}{{ post.url }}">{{ post.title }}</a>
+        {% endif %}
+      </h2>
+
+      <p class="publication-meta">
+        {% assign publication_date = post.date | default: "1900-01-01" %}
+        <strong>{{ post.venue }}</strong> · {{ publication_date | date: "%B %d, %Y" }}
+        {% if post.paperurl %}
+          · <a href="{{ post.paperurl }}">Show publication</a>
+        {% elsif post.link %}
+          · <a href="{{ post.link }}">Show publication</a>
+        {% else %}
+          · <a href="{{ base_path }}{{ post.url }}">Permalink</a>
+        {% endif %}
+      </p>
+
+      {% if post.excerpt %}
+        <p class="publication-excerpt">{{ post.excerpt }}</p>
+      {% endif %}
+
+      <div class="publication-body">
+        {{ post.content | markdownify }}
+      </div>
+    </article>
+    <hr />
+  {% endfor %}
+</div>
+
+
+

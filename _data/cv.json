@@ -1,0 +1,192 @@
+{
+  "basics": {
+    "name": "Sabih Ahmad Khan",
+    "email": "sakhan@email.sc.edu",
+    "phone": "+1-(803)-869-0914",
+    "website": "https://scholar.google.com/citations?user=6hUJwVsAAAAJ&hl=en",
+    "summary": "Doctoral researcher in Mechanical Engineering focusing on data-rich experimental mechanics and inverse methods for material property extraction.",
+    "location": {
+      "address": "541 Main Street (Horizon I), Office 410",
+      "postalCode": "",
+      "city": "Columbia",
+      "countryCode": "US",
+      "region": "South Carolina"
+    },
+    "profiles": [
+      {
+        "network": "Google Scholar",
+        "username": "",
+        "url": "https://scholar.google.com/citations?user=6hUJwVsAAAAJ&hl=en"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "sabih-a-khan-8a8576180",
+        "url": "https://www.linkedin.com/in/sabih-a-khan-8a8576180"
+      }
+    ]
+  },
+  "work": [
+    {
+      "company": "University of South Carolina",
+      "position": "Graduate Research Assistant (Experimental Solid Mechanics)",
+      "website": "",
+      "startDate": "2024-05",
+      "endDate": "Present",
+      "summary": "Conducting novel mechanical experiments using advanced metrology techniques to extract material yield surfaces from full-field experimental data; designed custom test fixtures; performed DIC, multiview registration, thermal-mechanical integration, and multimodal data fusion.",
+      "highlights": []
+    },
+    {
+      "company": "National Aerospace Science and Technology Park (NASTP Pvt. Ltd.)",
+      "position": "Senior Design Officer (SDO) – Structures Group",
+      "website": "",
+      "startDate": "2023-05",
+      "endDate": "2024-04",
+      "summary": "Worked on design and analysis of mechanical components; CAD modeling; MATLAB scripting; FEA; preparation of technical documentation and presentations.",
+      "highlights": []
+    },
+    {
+      "company": "College of Aeronautical Engineering (CAE)",
+      "position": "Research Engineer (Composite/Metal – Design and Manufacturing)",
+      "website": "",
+      "startDate": "2019-08",
+      "endDate": "2023-05",
+      "summary": "Composite modeling and analysis, process data sheets for composite curing, manufacturing of landing gear struts, testing criteria, supervised production staff, developed drop test rig, authored technical reports.",
+      "highlights": []
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of South Carolina",
+      "area": "Doctor of Philosophy in Mechanical Engineering (PhD-ME)",
+      "studyType": "PhD",
+      "startDate": "2024-05",
+      "endDate": "Present",
+      "gpa": "3.80",
+      "courses": [],
+      "notes": "Thesis: The Development of a Novel Framework for the Extraction of Material Properties Using Data-Rich Experimentation. Research Supervisor: Dr. Andrew J. Gross. Columbia, SC, USA."
+    },
+    {
+      "institution": "National University of Sciences and Technology (NUST)",
+      "area": "Master of Science in Mechanical Engineering (MSME)",
+      "studyType": "MS",
+      "startDate": "2020-10",
+      "endDate": "2023-08",
+      "gpa": "3.70",
+      "courses": [],
+      "notes": "Thesis: Characterization of failure modes of 3D printed CFRP/Al single lap joint under varying loading conditions. Research Supervisor: Dr. Haris Ali Khan. Islamabad, Pakistan."
+    },
+    {
+      "institution": "Air University",
+      "area": "Bachelor of Engineering in Mechanical Engineering (BEME)",
+      "studyType": "BEng",
+      "startDate": "2015-09",
+      "endDate": "2019-06",
+      "gpa": "3.50",
+      "courses": [],
+      "notes": "Final Year Project: Design and analysis of retraction mechanism and oleo-based shock struts of main and nose landing gears of a lightweight aircraft. Project Supervisor: Dr. Nadeem Shafi Khan. Islamabad, Pakistan."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Experimental Mechanics",
+      "level": "",
+      "keywords": ["3D Printing","Tensile Testing","Digital Image Correlation (DIC)","Infra-red Thermography","Fatigue Testing","In-situ Techniques","Fractography (SEM)","µ-XCT","Optical Microscopy","Metallography","Failure analysis"]
+    },
+    {
+      "name": "CAD & Simulation",
+      "level": "",
+      "keywords": ["SOLIDWORKS","AUTODESK Fusion","AUTODESK Inventor","AutoCAD","SolidCAM","CREO","ANSYS","ABAQUS-CAE","MSC ADAMS","ANSYS Material Designer"]
+    },
+    {
+      "name": "Programming & Documentation",
+      "level": "",
+      "keywords": ["MATLAB","Python","MS Office","LaTeX","Origin Pro"]
+    }
+  ],
+  "languages": [],
+  "interests": [],
+  "references": [
+    {
+      "name": "Dr. Andrew J. Gross",
+      "reference": "Assistant Professor, Department of Mechanical Engineering, University of South Carolina. Email: andrewgross@sc.edu"
+    },
+    {
+      "name": "Dr. Haris Ali Khan",
+      "reference": "Associate Professor, College of Aeronautical Engineering (CAE), NUST, Islamabad, Pakistan. Email: hakhan@cae.nust.edu.pk"
+    },
+    {
+      "name": "Dr. Syed Saad Javed",
+      "reference": "Associate Professor, College of Aeronautical Engineering (CAE), NUST, Islamabad, Pakistan. Email: saad.javaid@cae.nust.edu.pk"
+    },
+    {
+      "name": "Dr. Raja M. Awais Khan",
+      "reference": "Postdoctoral Researcher, King Fahd University of Petroleum and Minerals (KFUPM). Email: rawais@cae.nust.edu.pk"
+    }
+  ],
+  "publications": [
+    {"name": "A new performance indicator for heterogeneous elastoplastic material test specimens","publisher": "International Journal of Mechanical Sciences","releaseDate": "2026-03-01","website": "","summary": "Emami, Fakhreddin; Sabih Ahmad Khan; Gross, Andrew J."},
+    {"name": "An integrated framework for the prediction of Remaining Useful Life (RUL) of supersonic aircraft using experimental strain data","publisher": "Proceedings of the Institution of Mechanical Engineers, Part C","releaseDate": "2026-02-19","website": "","summary": "Ahmad, Zahid; Amjad, Ghulam Murtaza; Mian Ashfaq Ali; Faisal Siddiqui; Sabih Ahmad Khan; Aamir Mubashar."},
+    {"name": "A general fabrication approach for rapid prototyping of ceramic oxygen separation membranes","publisher": "Journal of Membrane Science","releaseDate": "2025","website": "","summary": "Wang, Gang; Sabih A. Khan; Gross, Andrew; Xue, Xingjian."},
+    {"name": "Design, development, and performance evaluation of FDM-based fastening techniques for single-lap joints","publisher": "JOM","releaseDate": "2024","website": "","summary": "Nazim, Maqsoora; Haris Ali Khan; Sabih Ahmad Khan; Hamza Liaqat; Khurram Rehman."},
+    {"name": "Development of a design space for dissimilar materials joining in aerospace applications","publisher": "The Aeronautical Journal","releaseDate": "2023","website": "","summary": "Sabih Ahmad Khan; Liaqat, H.; Akram, F.; Ali Khan, H."},
+    {"name": "Investigation of the mechanical behavior of FDM processed CFRP/Al hybrid joint at elevated temperatures","publisher": "Thin-Walled Structures","releaseDate": "2023","website": "","summary": "Sabih Ahmad Khan; Haris Ali Khan; Abdullah Khan; Shuaib Salamat; Syed Saad Javaid; Raja Muhammad Awais Khan."},
+    {"name": "Classification of progressive failure and mechanical behavior of dissimilar material hybrid joints at varying temperatures","publisher": "Thin-Walled Structures","releaseDate": "2023","website": "","summary": "Abidin, Zain ul; Sabih Ahmad Khan; Haris Ali Khan; Raja Awais; Khushbash, Sara."},
+    {"name": "A Novel Framework for Qualification of a Composite-Based Main Landing Gear Strut of a Lightweight Aircraft","publisher": "Polymers","releaseDate": "2023","website": "","summary": "Ahmad, Muhammad Ayaz; Shah, Syed Irtiza Ali; Sabih Ahmad Khan; Haris Ali Khan; Taimur Ali Shams."},
+    {"name": "Selection Methodology of Composite Material for Retractable Main Landing Gear Strut of a Lightweight Aircraft","publisher": "Applied Sciences","releaseDate": "2022","website": "","summary": "Ahmad, Muhammad Ayaz; Rafiq, Hamza; Shah, Syed Irtiza Ali; Sabih Ahmad Khan; Rizvi, Syed Tauqeer ul Islam; Taimur Ali Shams."}
+  ],
+  "presentations": [
+    {
+      "name": "Talk 1 on Relevant Topic in Your Field",
+      "event": "UC San Francisco, Department of Testing",
+      "date": "2012-03-01",
+      "location": "San Francisco, CA, USA",
+      "description": ""
+    },
+    {
+      "name": "Tutorial 1 on Relevant Topic in Your Field",
+      "event": "UC-Berkeley Institute for Testing Science",
+      "date": "2013-03-01",
+      "location": "Berkeley, CA, USA",
+      "description": ""
+    },
+    {
+      "name": "Talk 2 on Relevant Topic in Your Field",
+      "event": "London School of Testing",
+      "date": "2014-02-01",
+      "location": "London, UK",
+      "description": ""
+    },
+    {
+      "name": "Conference Proceeding talk 3 on Relevant Topic in Your Field",
+      "event": "Testing Institute of America 2014 Annual Conference",
+      "date": "2014-03-01",
+      "location": "Los Angeles, CA, USA",
+      "description": ""
+    }
+  ],
+  "teaching": [
+    {
+      "course": "Teaching experience 1",
+      "institution": "University 1, Department",
+      "date": "2014-01-01",
+      "role": "Undergraduate course",
+      "description": ""
+    },
+    {
+      "course": "Teaching experience 2",
+      "institution": "University 1, Department",
+      "date": "2015-01-01",
+      "role": "Workshop",
+      "description": ""
+    }
+  ],
+  "portfolio": [
+    {
+      "name": "Portfolio item number 1",
+      "category": "portfolio",
+      "date": "",
+      "url": "",
+      "description": "Short description of portfolio item number 1<br/><img src='/images/500x300.png'>"
+    }
+  ]
+}
